@@ -1,0 +1,339 @@
+[gd_scene format=3 uid="uid://q1n7bqqllnkv"]
+
+[node name="lights" type="Node3D" unique_id=708840627]
+
+[node name="SpotLight3D" type="SpotLight3D" parent="." unique_id=194527592]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D5" type="SpotLight3D" parent="." unique_id=162725596]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D6" type="SpotLight3D" parent="." unique_id=1809859909]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D2" type="SpotLight3D" parent="." unique_id=559606722]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D3" type="SpotLight3D" parent="." unique_id=263091394]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D4" type="SpotLight3D" parent="." unique_id=489980254]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284487, 0)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D7" type="SpotLight3D" parent="." unique_id=2137925973]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D8" type="SpotLight3D" parent="." unique_id=1587782138]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D9" type="SpotLight3D" parent="." unique_id=1846877266]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D10" type="SpotLight3D" parent="." unique_id=2023273729]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D11" type="SpotLight3D" parent="." unique_id=30094195]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D12" type="SpotLight3D" parent="." unique_id=1532160843]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284485, -32.827263)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D13" type="SpotLight3D" parent="." unique_id=732425494]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D14" type="SpotLight3D" parent="." unique_id=1790934991]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D15" type="SpotLight3D" parent="." unique_id=784382383]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D16" type="SpotLight3D" parent="." unique_id=477653351]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D17" type="SpotLight3D" parent="." unique_id=1135341446]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D18" type="SpotLight3D" parent="." unique_id=1784383999]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284483, -75.42541)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D19" type="SpotLight3D" parent="." unique_id=677517655]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D20" type="SpotLight3D" parent="." unique_id=2134799194]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D21" type="SpotLight3D" parent="." unique_id=1049862334]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D22" type="SpotLight3D" parent="." unique_id=1915478266]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D23" type="SpotLight3D" parent="." unique_id=323271608]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D24" type="SpotLight3D" parent="." unique_id=2108610016]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284487, 25.040009)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D25" type="SpotLight3D" parent="." unique_id=951770636]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D26" type="SpotLight3D" parent="." unique_id=291070267]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D27" type="SpotLight3D" parent="." unique_id=315301825]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D28" type="SpotLight3D" parent="." unique_id=384763459]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D29" type="SpotLight3D" parent="." unique_id=306732126]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D30" type="SpotLight3D" parent="." unique_id=100499483]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284489, 52.920124)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D31" type="SpotLight3D" parent="." unique_id=443423913]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D32" type="SpotLight3D" parent="." unique_id=1008901671]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D33" type="SpotLight3D" parent="." unique_id=987356175]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D34" type="SpotLight3D" parent="." unique_id=767556583]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D35" type="SpotLight3D" parent="." unique_id=2142369947]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D36" type="SpotLight3D" parent="." unique_id=1027656521]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.28449, 80.91615)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D37" type="SpotLight3D" parent="." unique_id=551461494]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 0, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 43.797417
+
+[node name="SpotLight3D38" type="SpotLight3D" parent="." unique_id=718557894]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 41.287743, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D39" type="SpotLight3D" parent="." unique_id=1357325589]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, 87.67362, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D40" type="SpotLight3D" parent="." unique_id=1819491647]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -28.952072, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D41" type="SpotLight3D" parent="." unique_id=1287812427]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -60.10831, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802
+
+[node name="SpotLight3D42" type="SpotLight3D" parent="." unique_id=109542302]
+transform = Transform3D(1, 0, 0, 0, -4.371139e-08, 1, 0, -1, -4.371139e-08, -86.10831, 18.284492, 98.00579)
+light_color = Color(1, 1, 0.7490196, 1)
+light_energy = 16.0
+light_indirect_energy = 4.485
+spot_range = 27.550816
+spot_angle = 50.97802

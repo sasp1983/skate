@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://c2d0goo26v3p1"]
+
+[ext_resource type="Script" uid="uid://5r4nqxiso42n" path="res://character_body_3d.gd" id="1_iwpo4"]
+[ext_resource type="Script" uid="uid://ba8yrh2phy1pl" path="res://camera_pivot.gd" id="2_fb3t6"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fb3t6"]
+
+[sub_resource type="Environment" id="Environment_iwpo4"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_vd578"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fb3t6"]
+albedo_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vd578"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vd578"]
+albedo_color = Color(0.4393515, 0.36620158, 0.30778366, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_c7tqt"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=527414976]
+script = ExtResource("1_iwpo4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=571136904]
+shape = SubResource("CapsuleShape3D_fb3t6")
+
+[node name="CameraPivot" type="Node3D" parent="." unique_id=1035481751]
+transform = Transform3D(1, 0, 0, 0, 0.9693297, 0.24576423, 0, -0.24576423, 0.9693297, 0, 0, 0)
+script = ExtResource("2_fb3t6")
+
+[node name="Camera3D" type="Camera3D" parent="CameraPivot" unique_id=1582717696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -1.8676901, 9.43646)
+environment = SubResource("Environment_iwpo4")
+
+[node name="VisualPivot" type="Node3D" parent="." unique_id=1074536895]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="VisualPivot" unique_id=2077439599]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, 5.9604645e-08, -5.9604645e-08)
+mesh = SubResource("CapsuleMesh_vd578")
+
+[node name="glasses" type="MeshInstance3D" parent="VisualPivot/MeshInstance3D" unique_id=444664678]
+transform = Transform3D(1.0487032, 0, 0, 0, -0.19999997, 1.7484554e-08, 0, -1.7484554e-08, -0.19999997, 0, 0.57254255, -0.4788344)
+material_override = SubResource("StandardMaterial3D_fb3t6")
+mesh = SubResource("BoxMesh_vd578")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="VisualPivot/MeshInstance3D" unique_id=796565423]
+transform = Transform3D(0.4809314, 0, 0, 0, 0.48093137, -2.1175824e-22, 0, 2.1175824e-22, 0.48093137, 0, 0.15202118, 0.7254941)
+material_override = SubResource("StandardMaterial3D_vd578")
+mesh = SubResource("CylinderMesh_c7tqt")

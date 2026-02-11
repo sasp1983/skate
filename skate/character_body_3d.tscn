@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://c2d0goo26v3p1"]
+
+[ext_resource type="Script" uid="uid://dkr2edkhembdf" path="res://bolt.gd" id="1_iwpo4"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_fb3t6"]
+
+[sub_resource type="Environment" id="Environment_iwpo4"]
+
+[sub_resource type="CapsuleMesh" id="CapsuleMesh_vd578"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fb3t6"]
+albedo_color = Color(0.20511743, 0.20511743, 0.20511743, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_vd578"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vd578"]
+albedo_color = Color(0.4393515, 0.36620158, 0.30778366, 1)
+
+[sub_resource type="CylinderMesh" id="CylinderMesh_c7tqt"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_iwpo4"]
+
+[node name="CharacterBody3D" type="CharacterBody3D" unique_id=527414976]
+script = ExtResource("1_iwpo4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=571136904]
+shape = SubResource("CapsuleShape3D_fb3t6")
+
+[node name="CameraRig" type="Node3D" parent="." unique_id=598257438]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 0, 0, 0, 0.99999994, 0, 3.5527137e-15, -3.5527137e-15)
+
+[node name="SpringArm3D" type="SpringArm3D" parent="CameraRig" unique_id=2100978660]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6355181, 0)
+spring_length = 5.0
+
+[node name="Camera3D" type="Camera3D" parent="CameraRig/SpringArm3D" unique_id=1582717696]
+environment = SubResource("Environment_iwpo4")
+
+[node name="MeshRigContainer" type="Node3D" parent="." unique_id=1550451541]
+
+[node name="LeanContainer" type="Node3D" parent="MeshRigContainer" unique_id=119519110]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MeshRigContainer/LeanContainer" unique_id=2077439599]
+transform = Transform3D(1, 0, 0, 0, 0.99999994, 7.1054274e-15, 0, -7.1054274e-15, 0.99999994, 0, 5.9604645e-08, -5.9604645e-08)
+mesh = SubResource("CapsuleMesh_vd578")
+
+[node name="glasses" type="MeshInstance3D" parent="MeshRigContainer/LeanContainer/MeshInstance3D" unique_id=444664678]
+transform = Transform3D(1.0487032, 0, 0, 0, -0.19999997, 1.7484554e-08, 0, -1.7484554e-08, -0.19999997, 0, 0.57254255, -0.4788344)
+material_override = SubResource("StandardMaterial3D_fb3t6")
+mesh = SubResource("BoxMesh_vd578")
+
+[node name="backpack" type="MeshInstance3D" parent="MeshRigContainer/LeanContainer/MeshInstance3D" unique_id=796565423]
+transform = Transform3D(0.4809314, 0, 0, 0, 0.48093137, -2.1175824e-22, 0, 2.1175824e-22, 0.48093137, 0, 0.15202118, 0.7254941)
+material_override = SubResource("StandardMaterial3D_vd578")
+mesh = SubResource("CylinderMesh_c7tqt")
+
+[node name="RightSkate" type="MeshInstance3D" parent="MeshRigContainer/LeanContainer/MeshInstance3D" unique_id=481672451]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 1, 0.2660334, -0.8429385, -0.117175475)
+mesh = SubResource("BoxMesh_iwpo4")
+
+[node name="LeftSkate" type="MeshInstance3D" parent="MeshRigContainer/LeanContainer/MeshInstance3D" unique_id=315572648]
+transform = Transform3D(0.3, 0, 0, 0, 0.3, 0, 0, 0, 1, -0.3339666, -0.8429385, -0.117175475)
+mesh = SubResource("BoxMesh_iwpo4")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=2076199318]
+transform = Transform3D(1, 0, 0, 0, 0.60175925, 0.79867756, 0, -0.79867756, 0.60175925, 0, 5.670985, 4.8339396)

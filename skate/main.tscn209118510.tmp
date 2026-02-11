@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://b4d6ejqcfhg8u"]
+
+[ext_resource type="PackedScene" uid="uid://c2d0goo26v3p1" path="res://character_body_3d.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://ddknaana871fo" path="res://terrain.tscn" id="2_0xm2m"]
+
+[node name="Node3D" type="Node3D" unique_id=544918895]
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=670572524]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15.803055, -0.4995, -198.46115)
+visible = false
+use_collision = true
+size = Vector3(783.5143, 0.001, 688.133)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1643776956]
+transform = Transform3D(1, 0, 0, 0, 0.2929725, 0.95612085, 0, -0.95612085, 0.2929725, 0, 122, -204)
+
+[node name="CharacterBody3D" parent="." unique_id=527414976 instance=ExtResource("1_ig7tw")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -12.331736, 15.597626, 1.9057531)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=866587403]
+
+[node name="terrain" parent="." unique_id=1241842421 instance=ExtResource("2_0xm2m")]
+transform = Transform3D(32.612648, 0, 0, 0, 32.612648, 0, 0, 0, 32.612648, 0, 0, 0)
